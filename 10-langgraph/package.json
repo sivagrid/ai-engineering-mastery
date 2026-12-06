@@ -1,0 +1,24 @@
+{
+  "name": "10-langgraph",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LangGraph.js: StateGraph, reducers, conditional routing, loops, checkpoints, human-in-the-loop interrupts and time travel",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx src/demo.ts"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.2",
+    "@langchain/langgraph": "^1.7.7",
+    "zod": "^4.6.7",
+    "@langchain/langgraph-checkpoint": "^1.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

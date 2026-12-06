@@ -1,0 +1,19 @@
+{
+  "name": "04-claude-code",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A sample repository configured for Claude Code: CLAUDE.md, settings, permission rules, tested hooks, rules and headless automation scripts",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint:config": "node scripts/validate-claude-config.mjs",
+    "review:headless": "node scripts/headless-review.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

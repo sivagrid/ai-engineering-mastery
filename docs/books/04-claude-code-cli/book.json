@@ -1,0 +1,9 @@
+{
+  "number": "04",
+  "title": "Claude Code CLI — Complete Developer Guide",
+  "subtitle": "Memory, permissions, commands, MCP, hooks, headless automation and the engineering workflows that make agentic coding reliable",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "04-Claude-Code-CLI.pdf",
+  "projects": ["04-claude-code"]
+}

@@ -1,0 +1,9 @@
+{
+  "number": "08",
+  "title": "MCP — Model Context Protocol",
+  "subtitle": "Architecture, protocol, transports, tools, resources and prompts — building, testing, securing and deploying MCP servers in TypeScript",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "08-MCP-Complete-Guide.pdf",
+  "projects": ["11-mcp-servers", "capstone-projects/ai-code-reviewer"]
+}

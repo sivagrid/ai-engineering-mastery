@@ -1,0 +1,12 @@
+[
+  { "input": "Refund my last payment, I cancelled before renewal.", "output": "billing" },
+  { "input": "The invoice PDF shows the wrong company name.", "output": "billing" },
+  { "input": "Integration with Slack fails with an error code 403.", "output": "technical" },
+  { "input": "Search results are not loading on Safari.", "output": "technical" },
+  { "input": "I forgot my password and the reset link expired.", "output": "account" },
+  { "input": "Please add my colleague as an admin on our account.", "output": "account" },
+  { "input": "Where is my order? Tracking says delivered but nothing arrived.", "output": "shipping" },
+  { "input": "Can you ship to Canada and how long does delivery take?", "output": "shipping" },
+  { "input": "Do you have a referral program?", "output": "other" },
+  { "input": "Loved the webinar yesterday, will there be a recording?", "output": "other" }
+]

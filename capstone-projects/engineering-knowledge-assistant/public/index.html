@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Engineering Knowledge Assistant</title>
+<style>
+  :root { --bg:#f6f7f9; --panel:#fff; --ink:#1d2433; --muted:#5b6475; --accent:#c2410c; --line:#e3e6ec; --user:#eef2ff; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14161b; --panel:#1c1f26; --ink:#e6e8ee; --muted:#9aa3b2; --line:#2c313b; --user:#252a3a; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:"Segoe UI",system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:14px 20px; border-bottom:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; }
+  header h1 { font-size:17px; margin:0; } header span { color:var(--muted); font-size:13px; }
+  main { display:grid; grid-template-columns: minmax(0,1fr) 340px; gap:16px; padding:16px; height:calc(100vh - 56px); }
+  @media (max-width: 860px) { main { grid-template-columns: 1fr; height:auto; } }
+  .panel { background:var(--panel); border:1px solid var(--line); border-radius:10px; display:flex; flex-direction:column; min-height:0; }
+  #messages { flex:1; overflow:auto; padding:16px; }
+  .msg { margin:0 0 14px; padding:10px 14px; border-radius:10px; line-height:1.5; white-space:pre-wrap; }
+  .user { background:var(--user); margin-left:15%; }
+  .bot { border:1px solid var(--line); margin-right:10%; }
+  .meta { font-size:12px; color:var(--muted); margin-top:6px; }
+  form { display:flex; gap:8px; padding:12px; border-top:1px solid var(--line); }
+  input[type=text] { flex:1; padding:10px 12px; border-radius:8px; border:1px solid var(--line); background:transparent; color:var(--ink); font-size:15px; }
+  button { padding:10px 16px; border:0; border-radius:8px; background:var(--accent); color:#fff; font-weight:600; cursor:pointer; }
+  button:disabled { opacity:.5; }
+  aside h2 { font-size:14px; margin:14px 14px 6px; }
+  #sources, #docs { padding:0 14px 10px; overflow:auto; font-size:13px; }
+  .src { border:1px solid var(--line); border-radius:8px; padding:8px; margin-bottom:8px; }
+  .src b { color:var(--accent); }
+  .upload { padding:10px 14px; border-top:1px solid var(--line); font-size:13px; }
+</style>
+</head>
+<body>
+<header><h1>Engineering Knowledge Assistant</h1><span id="status">loading…</span></header>
+<main>
+  <section class="panel">
+    <div id="messages"><div class="msg bot">Ask about deploys, incidents, API rules, databases, security or on-call. Answers cite their sources; follow-up questions keep context.</div></div>
+    <form id="ask"><input id="q" type="text" placeholder="e.g. What caused the November checkout outage?" autocomplete="off" required><button id="send">Ask</button></form>
+  </section>
+  <aside class="panel">
+    <h2>Sources for the last answer</h2><div id="sources"><p class="meta">None yet.</p></div>
+    <h2>Indexed documents</h2><div id="docs"></div>
+    <div class="upload"><label>Add .md / .txt / .pdf: <input id="file" type="file" accept=".md,.txt,.pdf"></label><div id="upmsg" class="meta"></div></div>
+  </aside>
+</main>
+<script>
+  let sessionId = null;
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+
+  async function refresh() {
+    const h = await (await fetch("/health")).json();
+    $("status").textContent = `${h.documents} docs · ${h.chunks} chunks · ${h.model}`;
+    const docs = await (await fetch("/documents")).json();
+    $("docs").innerHTML = docs.map((d) => `<div class="src">${esc(d.title)}<div class="meta">${esc(d.source || d.docId)} · ${d.chunks} chunks${d.pages ? ` · ${d.pages} pages` : ""}</div></div>`).join("");
+  }
+
+  function renderSources(list, cited) {
+    const citedSet = new Set(cited.map((c) => c.index));
+    $("sources").innerHTML = list.map((s) => `<div class="src"><b>[${s.index}]</b> ${esc(s.section)}${s.page ? ` (p. ${s.page})` : ""}${citedSet.has(s.index) ? " ✓" : ""}<div class="meta">${esc(s.snippet)}…</div></div>`).join("") || '<p class="meta">No sources.</p>';
+  }
+
+  $("ask").addEventListener("submit", (ev) => {
+    ev.preventDefault();
+    const q = $("q").value.trim();
+    if (!q) return;
+    $("q").value = "";
+    $("send").disabled = true;
+    $("messages").insertAdjacentHTML("beforeend", `<div class="msg user">${esc(q)}</div>`);
+    const bot = document.createElement("div");
+    bot.className = "msg bot";
+    $("messages").appendChild(bot);
+    let sources = [];
+    const url = `/chat/stream?q=${encodeURIComponent(q)}${sessionId ? `&sessionId=${sessionId}` : ""}`;
+    const es = new EventSource(url);
+    es.addEventListener("session", (e) => (sessionId = JSON.parse(e.data).sessionId));
+    es.addEventListener("sources", (e) => { sources = JSON.parse(e.data).sources; renderSources(sources, []); });
+    es.addEventListener("token", (e) => { bot.textContent += JSON.parse(e.data).text; $("messages").scrollTop = 1e9; });
+    es.addEventListener("done", (e) => {
+      const d = JSON.parse(e.data);
+      renderSources(sources, d.citations);
+      bot.insertAdjacentHTML("beforeend", `<div class="meta">${d.grounding.abstained ? "No answer in the documents" : d.grounding.grounded ? "✓ grounded in cited sources" : "⚠ some sentences are not supported by sources"}</div>`);
+      es.close(); $("send").disabled = false;
+    });
+    es.addEventListener("error", (e) => {
+      if (e.data) bot.textContent = "Error: " + JSON.parse(e.data).message;
+      es.close(); $("send").disabled = false;
+    });
+  });
+
+  $("file").addEventListener("change", async () => {
+    const f = $("file").files[0];
+    if (!f) return;
+    $("upmsg").textContent = "Uploading…";
+    const bytes = new Uint8Array(await f.arrayBuffer());
+    let bin = ""; for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+    const res = await fetch("/documents", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ filename: f.name, contentBase64: btoa(bin) }) });
+    const body = await res.json();
+    $("upmsg").textContent = res.ok ? `Indexed ${body.docId} (${body.chunks} chunks)` : `Failed: ${[].concat(body.message).join(", ")}`;
+    refresh();
+  });
+
+  refresh();
+</script>
+</body>
+</html>

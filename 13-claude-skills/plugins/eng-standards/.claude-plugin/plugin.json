@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "eng-standards",
+  "displayName": "Engineering Standards",
+  "version": "1.0.0",
+  "description": "Team engineering standards: test planning and incident-update skills, a read-only reviewer agent, and a guard hook",
+  "author": { "name": "Platform Team" },
+  "license": "MIT",
+  "keywords": ["standards", "review", "incidents"]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "01-ai-fundamentals",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Machine learning from scratch in TypeScript: regression, classification, clustering, neural networks",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx src/demos/index.ts",
+    "demo:linear": "tsx src/demos/linear-regression.demo.ts",
+    "demo:logistic": "tsx src/demos/logistic-regression.demo.ts",
+    "demo:kmeans": "tsx src/demos/kmeans.demo.ts",
+    "demo:nn": "tsx src/demos/neural-network.demo.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

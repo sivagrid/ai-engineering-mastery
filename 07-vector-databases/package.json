@@ -1,0 +1,25 @@
+{
+  "name": "07-vector-databases",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "VectorStore interface with a flat index, an HNSW index built from scratch, and a pgvector adapter; recall/latency benchmarks",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "bench": "tsx src/bench/benchmark.ts",
+    "db:up": "docker compose -f docker/docker-compose.yml up -d",
+    "db:down": "docker compose -f docker/docker-compose.yml down",
+    "demo:pg": "tsx src/bench/pgvector-demo.ts"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/pg": "^8.15.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

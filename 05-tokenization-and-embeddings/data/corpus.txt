@@ -1,0 +1,9 @@
+Deploying a service starts with a build. The build compiles the code, runs the tests and produces an artifact.
+The deployment pipeline promotes the artifact from staging to production. A failed deployment is rolled back.
+Developers deploy small changes often, because small deployments are easier to test and easier to roll back.
+Logging and monitoring tell the team whether the deployed service is healthy. When latency rises, the on-call
+engineer checks the logs, the metrics and the recent deployments. Testing in production is risky, so teams test
+in staging first. Tokenization splits text into tokens; a tokenizer learns frequent pieces such as "deploy",
+"ment" and "ing". The tokenizer reuses these pieces for unseen words like "redeploying" or "retesting".
+Embeddings turn tokens and sentences into vectors. Similar sentences have similar vectors, so a search engine can
+find documents about deployment even when the query says "release" or "rollout".

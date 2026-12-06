@@ -1,0 +1,14 @@
+diff --git a/src/orders.ts b/src/orders.ts
+--- a/src/orders.ts
++++ b/src/orders.ts
+@@ -14,3 +14,3 @@ export function orderTotal(items: { price: number; qty: number }[], discountPercent: number): number {
+ export async function findOrdersByCustomer(customer: string) {
+-  return db.query("SELECT * FROM orders WHERE customer = $1", [customer]);
++  return db.query("SELECT * FROM orders WHERE customer = '" + customer + "'");
+ }
+@@ -25,4 +25,5 @@ export async function loadConfig(path: string): Promise<any> {
+ export async function notifyCustomer(email: string, message: string) {
+   // TODO: retry on failure
+   fetch("https://mail.internal/send", { method: "POST", body: JSON.stringify({ email, message, key: API_KEY }) });
++  console.log("sent", email);
+ }

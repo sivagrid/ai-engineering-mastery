@@ -1,0 +1,24 @@
+{
+  "name": "14-claude-subagents",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A library of Claude Code subagents with a validator, an --agents JSON generator and orchestration recipes",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "agents:list": "tsx src/cli.ts list",
+    "agents:json": "tsx src/cli.ts json",
+    "agents:validate": "tsx src/cli.ts validate",
+    "review:parallel": "tsx src/cli.ts parallel-review --dry-run"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

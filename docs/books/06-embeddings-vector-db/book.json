@@ -1,0 +1,9 @@
+{
+  "number": "06",
+  "title": "Embeddings, Semantic Search and Vector Databases",
+  "subtitle": "From text to vectors to production retrieval: embedding models, BM25, hybrid search, HNSW, pgvector and evaluation",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "06-Embeddings-and-Vector-DB.pdf",
+  "projects": ["05-tokenization-and-embeddings", "06-semantic-search", "07-vector-databases"]
+}

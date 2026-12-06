@@ -1,0 +1,22 @@
+[
+  {"id":"q01","question":"How long does a rollback take?","expectedDoc":"deployment-guide","mustContain":["four minutes"]},
+  {"id":"q02","question":"When are production deploys allowed?","expectedDoc":"deployment-guide","mustContain":["Monday","Thursday"]},
+  {"id":"q03","question":"When is a canary aborted automatically?","expectedDoc":"deployment-guide","mustContain":["1%"]},
+  {"id":"q04","question":"Who writes customer-facing status page updates during an incident?","expectedDoc":"incident-response","mustContain":["communications lead"]},
+  {"id":"q05","question":"How soon must a postmortem be published?","expectedDoc":"incident-response","mustContain":["five business days"]},
+  {"id":"q06","question":"What does SEV1 mean?","expectedDoc":"incident-response","mustContain":["outage"]},
+  {"id":"q07","question":"What is the maximum page size limit for list endpoints?","expectedDoc":"api-guidelines","mustContain":["200"]},
+  {"id":"q08","question":"How many requests per minute does the public API allow?","expectedDoc":"api-guidelines","mustContain":["100"]},
+  {"id":"q09","question":"How long are deprecated API versions available?","expectedDoc":"api-guidelines","mustContain":["twelve months"]},
+  {"id":"q10","question":"How should indexes be created in production?","expectedDoc":"database-operations","mustContain":["CONCURRENTLY"]},
+  {"id":"q11","question":"How far back can we do point-in-time recovery?","expectedDoc":"database-operations","mustContain":["14 days"]},
+  {"id":"q12","question":"Where must long-running analytics queries run?","expectedDoc":"database-operations","mustContain":["read replica"]},
+  {"id":"q13","question":"How quickly must leaked secrets be rotated?","expectedDoc":"security-policy","mustContain":["one hour"]},
+  {"id":"q14","question":"How often are customer API keys rotated?","expectedDoc":"security-policy","mustContain":["90 days"]},
+  {"id":"q15","question":"How fast must critical dependency vulnerabilities be fixed?","expectedDoc":"security-policy","mustContain":["7 days"]},
+  {"id":"q16","question":"How quickly must the primary on-call acknowledge a page?","expectedDoc":"oncall-handbook","mustContain":["5 minutes"]},
+  {"id":"q17","question":"When does the on-call rotation hand over?","expectedDoc":"oncall-handbook","mustContain":["Monday"]},
+  {"id":"q18","question":"What is the office wifi password?","expectedDoc":null,"mustContain":[]},
+  {"id":"q19","question":"Which cloud region hosts the billing service?","expectedDoc":null,"mustContain":[]},
+  {"id":"q20","question":"What is our parental leave policy?","expectedDoc":null,"mustContain":[]}
+]

@@ -1,0 +1,24 @@
+{
+  "name": "09-langchain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LangChain.js v1: prompts, LCEL runnables, output parsers, structured output, retrieval chains and tool calling — runnable offline with fake models",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx src/demo.ts"
+  },
+  "dependencies": {
+    "@langchain/anthropic": "^1.6.7",
+    "@langchain/core": "^1.5.2",
+    "langchain": "^1.6.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

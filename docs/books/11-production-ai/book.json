@@ -1,0 +1,9 @@
+{
+  "number": "11",
+  "title": "Production AI Engineering",
+  "subtitle": "Reliability, cost, latency, security, observability, evaluation, deployment and governance for LLM applications",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "11-Production-AI-Engineering.pdf",
+  "projects": ["16-production-ai-engineering"]
+}

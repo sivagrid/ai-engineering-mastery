@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "engineering-kb": {
+      "command": "node",
+      "args": ["C:/path/to/ai-engineering-mastery/11-mcp-servers/dist/stdio.js"],
+      "env": { "KB_DIR": "C:/path/to/ai-engineering-mastery/11-mcp-servers/data/kb" }
+    }
+  }
+}

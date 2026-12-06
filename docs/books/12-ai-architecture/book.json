@@ -1,0 +1,9 @@
+{
+  "number": "12",
+  "title": "Advanced AI Architecture and Multi-Agent Systems",
+  "subtitle": "Reference architectures, coordination patterns, shared state, orchestration, human approval, evaluation and failure modes of multi-agent systems",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "12-AI-Architecture.pdf",
+  "projects": ["15-ai-multi-agent-systems", "capstone-projects/multi-agent-development-platform"]
+}

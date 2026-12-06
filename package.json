@@ -1,0 +1,19 @@
+{
+  "name": "ai-engineering-mastery",
+  "private": true,
+  "description": "Self-contained AI engineering curriculum: books, projects, capstones, Claude toolkit",
+  "workspaces": [
+    "0*-*",
+    "1*-*",
+    "capstone-projects/*",
+    "tools/*"
+  ],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build:pdf": "npm run build -w tools/pdf-builder",
+    "validate:pdf": "npm run validate -w tools/pdf-builder",
+    "index": "node tools/scripts/generate-learning-index.mjs"
+  }
+}

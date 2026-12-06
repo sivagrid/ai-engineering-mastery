@@ -1,0 +1,89 @@
+{
+  "builtAt": "2026-12-06T16:10:44.145Z",
+  "results": [
+    {
+      "folder": "01-ai-fundamentals",
+      "output": "01-AI-Fundamentals.pdf",
+      "pages": 42,
+      "words": 10101,
+      "missing": 0
+    },
+    {
+      "folder": "02-llms-and-prompt-engineering",
+      "output": "02-LLM-and-Prompt-Engineering.pdf",
+      "pages": 32,
+      "words": 5932,
+      "missing": 0
+    },
+    {
+      "folder": "03-claude-ecosystem",
+      "output": "03-Claude-Complete-Guide.pdf",
+      "pages": 27,
+      "words": 4283,
+      "missing": 0
+    },
+    {
+      "folder": "04-claude-code-cli",
+      "output": "04-Claude-Code-CLI.pdf",
+      "pages": 29,
+      "words": 4641,
+      "missing": 0
+    },
+    {
+      "folder": "05-rag",
+      "output": "05-RAG-Complete-Guide.pdf",
+      "pages": 25,
+      "words": 3873,
+      "missing": 0
+    },
+    {
+      "folder": "06-embeddings-vector-db",
+      "output": "06-Embeddings-and-Vector-DB.pdf",
+      "pages": 27,
+      "words": 4995,
+      "missing": 0
+    },
+    {
+      "folder": "07-langchain-langgraph",
+      "output": "07-LangChain-and-LangGraph.pdf",
+      "pages": 26,
+      "words": 3800,
+      "missing": 0
+    },
+    {
+      "folder": "08-mcp",
+      "output": "08-MCP-Complete-Guide.pdf",
+      "pages": 28,
+      "words": 4147,
+      "missing": 0
+    },
+    {
+      "folder": "09-ai-agents",
+      "output": "09-AI-Agents.pdf",
+      "pages": 25,
+      "words": 4548,
+      "missing": 0
+    },
+    {
+      "folder": "10-claude-extensibility",
+      "output": "10-Claude-Skills-and-Subagents.pdf",
+      "pages": 27,
+      "words": 4591,
+      "missing": 0
+    },
+    {
+      "folder": "11-production-ai",
+      "output": "11-Production-AI-Engineering.pdf",
+      "pages": 25,
+      "words": 4534,
+      "missing": 0
+    },
+    {
+      "folder": "12-ai-architecture",
+      "output": "12-AI-Architecture.pdf",
+      "pages": 27,
+      "words": 4303,
+      "missing": 0
+    }
+  ]
+}

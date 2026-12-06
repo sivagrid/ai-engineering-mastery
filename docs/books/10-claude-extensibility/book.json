@@ -1,0 +1,9 @@
+{
+  "number": "10",
+  "title": "Claude Skills, Subagents, Hooks and Plugins",
+  "subtitle": "Extending Claude Code and Claude with reusable expertise, specialist agents, deterministic automation and shareable packages",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "10-Claude-Skills-and-Subagents.pdf",
+  "projects": ["13-claude-skills", "14-claude-subagents", "04-claude-code"]
+}

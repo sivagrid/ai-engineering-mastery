@@ -1,0 +1,9 @@
+[
+  {"q":"How long does a rollback take?","doc":"deployment-guide","must":["four minutes"]},
+  {"q":"Who writes customer-facing status page updates during an incident?","doc":"incident-response","must":["communications lead"]},
+  {"q":"How many requests per minute does the public API allow?","doc":"api-guidelines","must":["100"]},
+  {"q":"How quickly must leaked secrets be rotated?","doc":"security-policy","must":["one hour"]},
+  {"q":"What was the root cause of the checkout outage in November?","doc":"postmortem-2025-11-checkout","must":["connection pool"],"page":1},
+  {"q":"Why did the canary not catch the checkout outage?","doc":"postmortem-2025-11-checkout","must":["10 minutes"],"page":2},
+  {"q":"What is the office wifi password?","doc":null,"must":[]}
+]

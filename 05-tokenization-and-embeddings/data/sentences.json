@@ -1,0 +1,11 @@
+[
+  { "topic": "deploy", "text": "How do I roll back a failed deployment to production?" },
+  { "topic": "deploy", "text": "Steps to revert the latest production release" },
+  { "topic": "deploy", "text": "Our deployment pipeline promotes builds from staging to production" },
+  { "topic": "auth", "text": "Reset a user's password and require two-factor authentication" },
+  { "topic": "auth", "text": "Users cannot log in after enabling 2FA" },
+  { "topic": "auth", "text": "Configure single sign-on with our identity provider" },
+  { "topic": "db", "text": "The Postgres query is slow; add an index on created_at" },
+  { "topic": "db", "text": "Database migration failed because of a missing column" },
+  { "topic": "db", "text": "Tune connection pool size for the Postgres database" }
+]

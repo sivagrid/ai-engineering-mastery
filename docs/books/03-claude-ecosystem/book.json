@@ -1,0 +1,9 @@
+{
+  "number": "03",
+  "title": "Claude Ecosystem — Web, Desktop, Models and API",
+  "subtitle": "Every way to use Claude, how to choose a model, and the Messages API in TypeScript from first call to production patterns",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "03-Claude-Complete-Guide.pdf",
+  "projects": ["03-claude-playground"]
+}

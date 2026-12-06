@@ -1,0 +1,9 @@
+{
+  "number": "05",
+  "title": "RAG — Fundamentals to Advanced Architecture",
+  "subtitle": "Retrieval-Augmented Generation for engineers: ingestion, chunking, hybrid retrieval, reranking, citations, evaluation and production operations",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "05-RAG-Complete-Guide.pdf",
+  "projects": ["08-rag-applications", "capstone-projects/engineering-knowledge-assistant"]
+}

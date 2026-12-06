@@ -1,0 +1,20 @@
+{
+  "name": "pdf-builder",
+  "version": "1.0.0",
+  "description": "Markdown to PDF book builder (headless Chrome)",
+  "scripts": {
+    "build": "node build.mjs",
+    "validate": "node validate.mjs"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "highlight.js": "^11.12.0",
+    "marked": "^18.4.0",
+    "mermaid": "^12.4.1",
+    "pdf-parse": "^2.4.5",
+    "puppeteer-core": "^26.0.0"
+  },
+  "private": true,
+  "type": "module"
+}

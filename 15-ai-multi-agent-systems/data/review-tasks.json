@@ -1,0 +1,32 @@
+[
+  {
+    "id": "orders-api",
+    "code": "app.get('/orders', async (req, res) => {\n  const rows = await db.query(\"SELECT * FROM orders WHERE customer = '\" + req.query.customer + \"'\");\n  for (const r of rows) { r.items = await db.query('SELECT * FROM items WHERE order_id = ' + r.id); }\n  res.json(rows);\n});",
+    "issues": ["sql-injection", "n-plus-one", "missing-error-handling"]
+  },
+  {
+    "id": "config-loader",
+    "code": "const API_KEY = 'sk-live-9f8e7d6c5b4a';\nexport function loadConfig(path) {\n  const raw = fs.readFileSync(path, 'utf8');\n  return eval('(' + raw + ')');\n}",
+    "issues": ["hardcoded-secret", "eval-usage", "sync-io"]
+  },
+  {
+    "id": "report-job",
+    "code": "export async function buildReport(ids) {\n  const out = [];\n  for (const id of ids) { out.push(await fetchUser(id)); }\n  return out;\n}",
+    "issues": ["missing-error-handling", "n-plus-one"]
+  },
+  {
+    "id": "pure-utils",
+    "code": "export function chunk(arr, size) {\n  const out = [];\n  for (let i = 0; i < arr.length; i += size) out.push(arr.slice(i, i + size));\n  return out;\n}",
+    "issues": []
+  },
+  {
+    "id": "upload-handler",
+    "code": "app.post('/upload', (req, res) => {\n  const data = fs.readFileSync(req.body.path);\n  exec('convert ' + req.body.path + ' out.png');\n  res.send('ok');\n});",
+    "issues": ["sync-io", "command-injection", "missing-error-handling"]
+  },
+  {
+    "id": "token-cache",
+    "code": "const cache = {};\nexport async function getToken(user) {\n  try {\n    if (!cache[user]) cache[user] = await auth.issue(user);\n    return cache[user];\n  } catch (e) { logger.error(e); throw e; }\n}",
+    "issues": []
+  }
+]

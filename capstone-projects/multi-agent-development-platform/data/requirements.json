@@ -1,0 +1,5 @@
+[
+  { "id": "tasks", "requirement": "A task tracker where users can create tasks with a title and due date, list tasks, and mark tasks as done." },
+  { "id": "bookmarks", "requirement": "A bookmark manager where users can create bookmarks with a url and tags, list bookmarks, and delete bookmarks." },
+  { "id": "expenses", "requirement": "An expense log where users can create expenses with an amount and category, list expenses, and update expenses." }
+]

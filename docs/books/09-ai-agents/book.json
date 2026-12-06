@@ -1,0 +1,9 @@
+{
+  "number": "09",
+  "title": "AI Agents and Agentic AI",
+  "subtitle": "Workflow patterns, the agent loop, tool design, memory, planning, guardrails, Claude's agent platforms and agent evaluation",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "09-AI-Agents.pdf",
+  "projects": ["12-ai-agents"]
+}

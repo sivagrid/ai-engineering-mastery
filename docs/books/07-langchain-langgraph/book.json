@@ -1,0 +1,9 @@
+{
+  "number": "07",
+  "title": "LangChain and LangGraph",
+  "subtitle": "Composable chains, retrieval and tools with LangChain.js v1; stateful, durable, human-in-the-loop workflows with LangGraph.js",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "07-LangChain-and-LangGraph.pdf",
+  "projects": ["09-langchain", "10-langgraph", "capstone-projects/multi-agent-development-platform"]
+}

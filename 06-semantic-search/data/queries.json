@@ -1,0 +1,22 @@
+[
+  {"query":"how to undo a bad release","relevant":["d01","d02"]},
+  {"query":"rollback production deployment","relevant":["d01","d02","d03"]},
+  {"query":"gradually roll out new version to some users","relevant":["d03","d04"]},
+  {"query":"user forgot password","relevant":["d05"]},
+  {"query":"lost authenticator phone 2FA recovery","relevant":["d06"]},
+  {"query":"SAML SSO setup for enterprise","relevant":["d07","d05"]},
+  {"query":"rotate API keys safely","relevant":["d08"]},
+  {"query":"postgres query slow missing index","relevant":["d12","d09"]},
+  {"query":"too many database connections","relevant":["d10"]},
+  {"query":"zero downtime schema migration","relevant":["d11"]},
+  {"query":"restore database to a point in time","relevant":["d13"]},
+  {"query":"trace a request across microservices","relevant":["d16","d14"]},
+  {"query":"what to alert on for latency","relevant":["d15"]},
+  {"query":"HTTP 429 too many requests","relevant":["d18"]},
+  {"query":"breaking API change policy","relevant":["d19"]},
+  {"query":"webhook signature and retry","relevant":["d20"]},
+  {"query":"how big should a pull request be","relevant":["d21"]},
+  {"query":"escalation during on-call page","relevant":["d22","d17"]},
+  {"query":"cache stampede redis","relevant":["d23"]},
+  {"query":"where to store passwords and tokens for services","relevant":["d25","d08"]}
+]

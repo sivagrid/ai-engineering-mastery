@@ -1,0 +1,9 @@
+{
+  "number": "02",
+  "title": "LLMs, Transformers, Tokenization and Prompt Engineering",
+  "subtitle": "How large language models work inside, and how to instruct, structure and evaluate them like an engineer",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "02-LLM-and-Prompt-Engineering.pdf",
+  "projects": ["02-prompt-engineering", "05-tokenization-and-embeddings"]
+}

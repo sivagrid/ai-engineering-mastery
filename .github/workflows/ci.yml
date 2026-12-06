@@ -1,0 +1,30 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Typecheck all workspaces
+        run: npm run typecheck
+      - name: Test all workspaces (offline: mock providers, no API key)
+        run: npm test
+      - name: Verify Claude Code kit
+        run: node claude-toolkit/verify-kit.mjs
+      - name: Validate Claude config in project 04
+        working-directory: 04-claude-code
+        run: node scripts/validate-claude-config.mjs

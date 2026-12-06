@@ -1,0 +1,24 @@
+{
+  "name": "02-prompt-engineering",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Typed prompt templates, few-shot selection, structured output parsing and a prompt evaluation harness",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx src/demos/run-templates.ts",
+    "eval": "tsx src/eval/cli.ts",
+    "eval:compare": "tsx src/eval/cli.ts --compare"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "number": "01",
+  "title": "AI and Machine Learning Fundamentals",
+  "subtitle": "The mathematics, algorithms and intuitions behind modern AI — implemented from scratch in TypeScript",
+  "edition": "1.0",
+  "lastVerified": "2026-12-06",
+  "output": "01-AI-Fundamentals.pdf",
+  "projects": ["01-ai-fundamentals"]
+}

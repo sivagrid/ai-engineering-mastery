@@ -1,0 +1,20 @@
+{
+  "name": "05-tokenization-and-embeddings",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BPE tokenizer from scratch, TF-IDF and feature-hashing embeddings, similarity metrics, optional local transformer embeddings",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo:bpe": "tsx src/demos/bpe.demo.ts",
+    "demo:similarity": "tsx src/demos/similarity.demo.ts",
+    "demo:transformers": "tsx src/demos/transformers.demo.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

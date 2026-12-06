@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ai-engineering-mastery-local",
+  "description": "Local marketplace for the AI Engineering Mastery course plugins",
+  "owner": { "name": "AI Engineering Mastery" },
+  "plugins": [
+    {
+      "name": "eng-standards",
+      "source": "./plugins/eng-standards",
+      "description": "Test-plan and incident-update skills, a standards reviewer agent, and a no-secrets hook"
+    }
+  ]
+}

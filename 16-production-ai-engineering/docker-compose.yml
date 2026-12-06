@@ -1,0 +1,6 @@
+services:
+  gateway:
+    build: .
+    ports: ["3016:3016"]
+    env_file: [.env]          # copy .env.example to .env first; never commit .env
+    restart: unless-stopped

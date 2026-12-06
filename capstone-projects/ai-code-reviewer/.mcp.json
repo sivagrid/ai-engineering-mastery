@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "code-assistant": {
+      "command": "npx",
+      "args": ["tsx", "src/mcp/stdio.ts"],
+      "env": { "REPO_ROOT": "${REPO_ROOT:-./sample-repo}", "LLM_PROVIDER": "${LLM_PROVIDER:-mock}" }
+    }
+  }
+}

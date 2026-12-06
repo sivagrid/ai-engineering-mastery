@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "engineering-kb": {
+      "command": "npx",
+      "args": ["tsx", "11-mcp-servers/src/stdio.ts"],
+      "env": { "KB_DIR": "${KB_DIR:-11-mcp-servers/data/kb}" }
+    }
+  }
+}

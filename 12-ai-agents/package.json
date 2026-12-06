@@ -1,0 +1,22 @@
+{
+  "name": "12-ai-agents",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An agent loop from scratch: tool registry with validation, budgets, memory, guardrails, human approval and tracing — offline or with Claude",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "demo": "tsx src/demo.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "11-mcp-servers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An MCP server (tools, resources, prompts) for an engineering knowledge base over stdio and Streamable HTTP, with in-memory client tests",
+  "bin": { "kb-mcp": "dist/stdio.js" },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "start:stdio": "tsx src/stdio.ts",
+    "start:http": "tsx src/http.ts",
+    "client": "tsx src/demo-client.ts",
+    "inspector": "npx @modelcontextprotocol/inspector tsx src/stdio.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
