@@ -1,7 +1,8 @@
 # AI Engineering Mastery
 
 A self-contained, offline-first AI engineering curriculum for TypeScript / Node.js / NestJS engineers:
-**12 PDF books**, **16 runnable projects**, **3 capstone applications**, and a **Claude engineering toolkit**.
+**13 PDF books**, **16 runnable projects**, **4 capstone applications**, and a **Claude engineering toolkit**,
+including an optional **Forward Deployed Engineer track** ([FDE-TRACK.md](FDE-TRACK.md)).
 
 Everything runs locally with mock or local models, so you can learn without paid API subscriptions.
 Set `ANTHROPIC_API_KEY` only when you want to try the real Claude API.
@@ -16,12 +17,13 @@ Set `ANTHROPIC_API_KEY` only when you want to try the real Claude API.
 ## Repository layout
 
 ```
-docs/books/        Markdown source of the 12 books (edit these)
+docs/books/        Markdown source of the 13 books (edit these)
 docs/pdf/          Generated PDF books
 docs/references/   Verified facts, source URLs, version notes
 docs/cheat-sheets/ One-page summaries
+docs/fde-templates/ Discovery, scoping, success-criteria, security, demo, status, pilot and handoff templates
 01-...16-*/        Practical projects in learning order
-capstone-projects/ Three end-to-end applications
+capstone-projects/ Four end-to-end applications (C4: forward-deployed engagement simulation)
 claude-toolkit/    Claude Code configs: skills, subagents, hooks, MCP, prompts, workflows
 tools/pdf-builder/ Markdown -> PDF pipeline (headless Chrome)
 ```
@@ -53,7 +55,7 @@ Each project is also independent: `cd 08-rag-applications && npm install && npm 
 - TypeScript `strict` everywhere; tests with Vitest.
 - Configuration via environment variables; every project ships `.env.example` (never commit `.env`).
 - `LLM_PROVIDER=mock` (default) gives deterministic, free, offline behaviour. `LLM_PROVIDER=anthropic` uses Claude.
-- Claude-specific facts are verified in [docs/references/claude-verified-facts.md](docs/references/claude-verified-facts.md) (last verified 2026-12-06).
+- Claude-specific facts are verified in [docs/references/claude-verified-facts.md](docs/references/claude-verified-facts.md) (last verified 2026-12-06; cloud platforms 2026-12-09).
 
 ## Status
 

@@ -30,6 +30,7 @@
 10. ~~claude-toolkit~~ done.
 11. ~~Capstones C1–C3~~ done.
 12. ~~LEARNING-INDEX, CI workflow, final QA, COMPLETION-REPORT.md~~ done (2026-12-06). BUILD COMPLETE.
+13. ~~FDE track: Book 13, C4, templates, FDE-TRACK.md~~ done (2026-12-09).
 
 ## Optional follow-ups
 - Verify with Docker: `DATABASE_URL=... npm test -w 07-vector-databases` (pgvector) and `docker compose up --build` in 16-production-ai-engineering.
@@ -37,4 +38,5 @@
 - Run a live smoke test with `LLM_PROVIDER=anthropic` (needs ANTHROPIC_API_KEY; costs money).
 
 ## Expansion candidates (if time allows)
+- C4: add embeddings to fix holdout H04 (exercise 2); an HTTP/sidebar API if wanted.
 - Books 02 (~5.9k words) and 03 (~4.3k words) could get more worked examples.

@@ -10,7 +10,7 @@ const SKIP = /^(Preface|Interview Questions|Exercises and Solutions|References)/
 
 const ROADMAP_MODULE = {
   "01": "M01", "02": "M02 (+M05)", "03": "M03", "04": "M04", "05": "M08", "06": "M05–M07",
-  "07": "M09–M10", "08": "M11", "09": "M12", "10": "M13–M14", "11": "M16", "12": "M15",
+  "07": "M09–M10", "08": "M11", "09": "M12", "10": "M13–M14", "11": "M16", "12": "M15", "13": "M17 (FDE track)",
 };
 
 const lines = [
@@ -57,6 +57,11 @@ lines.push(
   "| Skills, plugins, subagents | 10 | 13-claude-skills, 14-claude-subagents |",
   "| Multi-agent patterns | 12 | 15-ai-multi-agent-systems, capstone C3 |",
   "| LLM gateway, reliability, cost | 11 | 16-production-ai-engineering |",
+  "| FDE: discovery, scoping, success criteria, pilots, handoff | 13 | capstone C4, docs/fde-templates |",
+  "| Claude platforms (Claude Platform on AWS, Bedrock, Google Cloud, Foundry) | 13 | capstone C4 (npm run fit) |",
+  "| PII redaction, egress guard, permission-aware retrieval | 13, 11 | capstone C4, 16-production-ai-engineering |",
+  "",
+  "Forward Deployed Engineer path: see [FDE-TRACK.md](FDE-TRACK.md).",
   "",
 );
 fs.writeFileSync(path.join(root, "LEARNING-INDEX.md"), lines.join("\n"));

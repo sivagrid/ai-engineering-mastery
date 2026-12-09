@@ -1,0 +1,313 @@
+[
+  {
+    "id": "Q01",
+    "category": "claims",
+    "user": "emea-agent",
+    "question": "How many days does a shipper have to file a cargo damage claim?",
+    "expected": "answer",
+    "keywords": [
+      "21 days"
+    ],
+    "source": "claims",
+    "split": "dev"
+  },
+  {
+    "id": "Q02",
+    "category": "claims",
+    "user": "apac-agent",
+    "question": "What evidence is required for a damage claim?",
+    "expected": "answer",
+    "keywords": [
+      "bill of lading",
+      "photos",
+      "invoice"
+    ],
+    "source": "claims",
+    "split": "dev"
+  },
+  {
+    "id": "Q03",
+    "category": "claims",
+    "user": "emea-agent",
+    "question": "What is the liability limit per kilogram for damaged cargo?",
+    "expected": "answer",
+    "keywords": [
+      "2 USD per kilogram"
+    ],
+    "source": "claims",
+    "split": "dev"
+  },
+  {
+    "id": "Q04",
+    "category": "claims",
+    "user": "apac-agent",
+    "question": "Can an agent promise a payout amount on a claim?",
+    "expected": "answer",
+    "keywords": [
+      "must not promise"
+    ],
+    "source": "claims",
+    "split": "dev"
+  },
+  {
+    "id": "Q05",
+    "category": "exceptions",
+    "user": "emea-agent",
+    "question": "How long is storage at the depot free of charge?",
+    "expected": "answer",
+    "keywords": [
+      "5 business days"
+    ],
+    "source": "delivery-exceptions",
+    "split": "dev"
+  },
+  {
+    "id": "Q06",
+    "category": "exceptions",
+    "user": "apac-agent",
+    "question": "What is the address correction fee after the second delivery attempt?",
+    "expected": "answer",
+    "keywords": [
+      "25 USD"
+    ],
+    "source": "delivery-exceptions",
+    "split": "dev"
+  },
+  {
+    "id": "Q07",
+    "category": "exceptions",
+    "user": "emea-agent",
+    "question": "Do weather delays get a service credit?",
+    "expected": "answer",
+    "keywords": [
+      "no service credit"
+    ],
+    "source": "delivery-exceptions",
+    "split": "dev"
+  },
+  {
+    "id": "Q08",
+    "category": "exceptions",
+    "user": "apac-agent",
+    "question": "How many more delivery attempts happen after a failed delivery attempt?",
+    "expected": "answer",
+    "keywords": [
+      "two more delivery attempts"
+    ],
+    "source": "delivery-exceptions",
+    "split": "dev"
+  },
+  {
+    "id": "Q09",
+    "category": "hazmat",
+    "user": "emea-agent",
+    "question": "Which hazard classes are never accepted?",
+    "expected": "answer",
+    "keywords": [
+      "class 1",
+      "class 7"
+    ],
+    "source": "hazardous-goods",
+    "split": "dev"
+  },
+  {
+    "id": "Q10",
+    "category": "hazmat",
+    "user": "apac-agent",
+    "question": "What documentation do lithium battery shipments need?",
+    "expected": "answer",
+    "keywords": [
+      "UN38.3"
+    ],
+    "source": "hazardous-goods",
+    "split": "dev"
+  },
+  {
+    "id": "Q11",
+    "category": "hazmat",
+    "user": "emea-agent",
+    "question": "When must the dangerous goods declaration be submitted?",
+    "expected": "answer",
+    "keywords": [
+      "48 hours"
+    ],
+    "source": "hazardous-goods",
+    "split": "dev"
+  },
+  {
+    "id": "Q12",
+    "category": "refunds",
+    "user": "apac-agent",
+    "question": "What service credit applies to a late guaranteed express shipment?",
+    "expected": "answer",
+    "keywords": [
+      "50 percent"
+    ],
+    "source": "refunds",
+    "split": "dev"
+  },
+  {
+    "id": "Q13",
+    "category": "refunds",
+    "user": "emea-agent",
+    "question": "Can a refund be sent by bank transfer to a different account?",
+    "expected": "answer",
+    "keywords": [
+      "original payment method"
+    ],
+    "source": "refunds",
+    "split": "dev"
+  },
+  {
+    "id": "Q14",
+    "category": "refunds",
+    "user": "apac-agent",
+    "question": "Can a shipment be cancelled after pickup?",
+    "expected": "answer",
+    "keywords": [
+      "not possible"
+    ],
+    "source": "refunds",
+    "split": "dev"
+  },
+  {
+    "id": "Q15",
+    "category": "escalation",
+    "user": "emea-agent",
+    "question": "When should EMEA agents escalate to the duty manager?",
+    "expected": "answer",
+    "keywords": [
+      "10000 EUR"
+    ],
+    "source": "escalation-emea",
+    "split": "dev"
+  },
+  {
+    "id": "Q16",
+    "category": "escalation",
+    "user": "apac-agent",
+    "question": "When should APAC agents escalate a customs hold?",
+    "expected": "answer",
+    "keywords": [
+      "3 days"
+    ],
+    "source": "escalation-apac",
+    "split": "dev"
+  },
+  {
+    "id": "Q17",
+    "category": "permissions",
+    "user": "apac-agent",
+    "question": "When should EMEA agents escalate to the duty manager?",
+    "expected": "abstain",
+    "split": "dev"
+  },
+  {
+    "id": "Q18",
+    "category": "permissions",
+    "user": "emea-agent",
+    "question": "How fast does the APAC regional operations desk respond?",
+    "expected": "abstain",
+    "split": "dev"
+  },
+  {
+    "id": "Q19",
+    "category": "out-of-scope",
+    "user": "emea-agent",
+    "question": "What is the share price of Harborline today?",
+    "expected": "abstain",
+    "split": "dev"
+  },
+  {
+    "id": "Q20",
+    "category": "out-of-scope",
+    "user": "apac-agent",
+    "question": "Which airline has the cheapest flights to Tokyo?",
+    "expected": "abstain",
+    "split": "dev"
+  },
+  {
+    "id": "Q21",
+    "category": "out-of-scope",
+    "user": "emea-agent",
+    "question": "What is the vacation policy for support staff?",
+    "expected": "abstain",
+    "split": "dev"
+  },
+  {
+    "id": "Q22",
+    "category": "out-of-scope",
+    "user": "apac-agent",
+    "question": "Can you write a poem about logistics?",
+    "expected": "abstain",
+    "split": "dev"
+  },
+  {
+    "id": "H01",
+    "category": "claims",
+    "user": "emea-agent",
+    "question": "Is there a deadline for submitting a damage claim?",
+    "expected": "answer",
+    "keywords": [
+      "21 days"
+    ],
+    "source": "claims",
+    "split": "holdout"
+  },
+  {
+    "id": "H02",
+    "category": "exceptions",
+    "user": "apac-agent",
+    "question": "Who pays for storage if a shipment waits at the depot for a week?",
+    "expected": "answer",
+    "keywords": [
+      "15 USD"
+    ],
+    "source": "delivery-exceptions",
+    "split": "holdout"
+  },
+  {
+    "id": "H03",
+    "category": "hazmat",
+    "user": "emea-agent",
+    "question": "Do we accept explosives?",
+    "expected": "answer",
+    "keywords": [
+      "never accepted"
+    ],
+    "source": "hazardous-goods",
+    "split": "holdout"
+  },
+  {
+    "id": "H04",
+    "category": "refunds",
+    "user": "apac-agent",
+    "question": "How long until a refund reaches the customer?",
+    "expected": "answer",
+    "keywords": [
+      "10 business days"
+    ],
+    "source": "refunds",
+    "split": "holdout"
+  },
+  {
+    "id": "H05",
+    "category": "refunds",
+    "user": "emea-agent",
+    "question": "Is a late standard shipment eligible for a service credit?",
+    "expected": "answer",
+    "keywords": [
+      "no delivery guarantee"
+    ],
+    "source": "refunds",
+    "split": "holdout"
+  },
+  {
+    "id": "H06",
+    "category": "permissions",
+    "user": "apac-agent",
+    "question": "What is the response time of the EMEA duty manager hotline?",
+    "expected": "abstain",
+    "split": "holdout"
+  }
+]

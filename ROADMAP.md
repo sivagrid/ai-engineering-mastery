@@ -12,7 +12,8 @@ Read the book chapter  ->  Open the project  ->  Run the tests  ->  Do the exerc
 - **Toolkit:** `claude-toolkit/` (reference configs for Claude Code)
 - **Track progress:** tick boxes in [PROGRESS.md](PROGRESS.md)
 
-Total estimated time: **~190–240 hours** (about 12–16 weeks at 15 h/week).
+Total estimated time: **~190–240 hours** (about 12–16 weeks at 15 h/week), plus **~25–35 hours** for the optional
+Forward Deployed Engineer track (M17 + C4; see [FDE-TRACK.md](FDE-TRACK.md)).
 
 ## How the pieces fit
 
@@ -23,6 +24,7 @@ flowchart LR
   O --> C[Phase D<br/>Claude extensibility<br/>M13-M14]
   C --> P[Phase E<br/>Production & multi-agent<br/>M15-M16]
   P --> X[Phase F<br/>Capstones<br/>C1-C3]
+  X -.-> G[Phase G, optional<br/>FDE track<br/>M17 + C4]
 ```
 
 ## Phase A — Foundations
@@ -119,6 +121,17 @@ flowchart LR
 | C2 | [AI Software Engineering Assistant](capstone-projects/ai-code-reviewer/) | M03, M11–M14 |
 | C3 | [Multi-Agent Development Platform](capstone-projects/multi-agent-development-platform/) | M10, M12, M15, M16 |
 
+## Phase G — Forward Deployed Engineer track (optional, 25–35 h)
+
+### M17 · Forward Deployed AI Engineering — 25–35 h
+- **Read:** Book 13. **Project:** [`capstone-projects/forward-deployed-engagement`](capstone-projects/forward-deployed-engagement/) (C4) — use-case scoring, platform feature fit, messy-data ingestion with PII redaction, permission-aware copilot with egress guard, acceptance evals against agreed success criteria, handoff runbook. **Templates:** [`docs/fde-templates/`](docs/fde-templates/).
+- **Completion criteria:** you can run a discovery interview and write a two-page scoping doc; you can explain which Claude features each cloud platform lacks and design around it; C4's `npm run eval` passes and you've done at least three of its exercises (including fixing H04 without touching the dev set).
+- **Full path:** [FDE-TRACK.md](FDE-TRACK.md).
+
+| # | Capstone | Builds on |
+|---|---|---|
+| C4 | [Forward-Deployed Engagement Simulation](capstone-projects/forward-deployed-engagement/) | M06, M08, M16, M17 |
+
 ## Suggested weekly schedule (15 h/week)
 
 | Week | Modules |
@@ -136,9 +149,11 @@ flowchart LR
 | 12 | M15 |
 | 13 | M16 |
 | 14–16 | Capstones |
+| 17–18 | Optional: M17 + C4 (FDE track) |
 
 ## Fast tracks
 
 - **"I need RAG at work next month":** M02 → M03 → M05 → M06 → M07 → M08 → C1.
 - **"I want to master Claude Code":** M03 → M04 → M11 → M13 → M14 → C2.
 - **"I'm building agents":** M02 → M03 → M10 → M12 → M15 → M16 → C3.
+- **"I'm interviewing for Forward Deployed Engineer roles":** see [FDE-TRACK.md](FDE-TRACK.md) (M02 → M03 → M08 → M11 → M16 → M17 → C1 → C4).

@@ -31,6 +31,7 @@ Legend: ✅ done & validated · 🟡 in progress · ⬜ not started
 | 10 Skills, Subagents, Hooks, Plugins | ✅ 4 files | ✅ 27 pages, validated |
 | 11 Production AI Engineering | ✅ 4 files | ✅ 25 pages, validated |
 | 12 AI Architecture & Multi-Agent | ✅ 4 files | ✅ 27 pages, validated |
+| 13 Forward Deployed AI Engineering (FDE track) | ✅ 5 files, ~8.6k words | ✅ 36 pages, validated |
 
 ### Phase 3 — Projects
 | Project | Code | Tests pass | README |
@@ -63,11 +64,13 @@ Legend: ✅ done & validated · 🟡 in progress · ⬜ not started
 | C1 Engineering Knowledge Assistant | ✅ 15 tests, eval 7/7, UI verified in browser |
 | C2 AI Software Engineering Assistant | ✅ 16 tests, MCP stdio smoke-tested |
 | C3 Multi-Agent Development Platform | ✅ 10 tests, eval 3/3 released, generated code typechecks |
+| C4 Forward-Deployed Engagement Simulation (FDE track) | ✅ 34 tests, offline criteria met (dev 22/22, holdout 5/6) |
 
 ### Phase 6 — QA
 | Item | Status |
 |---|---|
 | All tests green (272 passed, 4 pgvector skipped), typecheck clean, 12 PDFs validated, 105 links OK, kit verified, secret scan clean | ✅ 2026-12-06 |
+| FDE track re-QA: 306 passed (4 skipped), typecheck clean, 13 PDFs validated, 109 links OK | ✅ 2026-12-09 |
 | Cheat sheets (5) + CI workflow (.github/workflows/ci.yml) | ✅ |
 | COMPLETION-REPORT.md | ✅ |
 
@@ -89,6 +92,8 @@ Legend: ✅ done & validated · 🟡 in progress · ⬜ not started
 - [ ] M14 Subagents & Hooks
 - [ ] M15 Multi-Agent Systems
 - [ ] M16 Production AI Engineering
+- [ ] M17 Forward Deployed AI Engineering (optional FDE track)
 - [ ] C1 Engineering Knowledge Assistant
 - [ ] C2 AI Software Engineering Assistant
 - [ ] C3 Multi-Agent Development Platform
+- [ ] C4 Forward-Deployed Engagement Simulation (optional FDE track)

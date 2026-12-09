@@ -28,6 +28,7 @@ Every project is independent: own `package.json`, `README.md`, `.env.example`, t
 | [Engineering Knowledge Assistant](capstone-projects/engineering-knowledge-assistant/) | PDF/Markdown ingestion, chunking, embeddings, vector store, hybrid search, reranking, citations, Claude, chat UI | NestJS, static web UI, optional pgvector |
 | [AI Software Engineering Assistant](capstone-projects/ai-code-reviewer/) | Repo analysis, code understanding, AI review, bug heuristics, test & doc generation, MCP server, skills | NestJS, TypeScript compiler API, MCP |
 | [Multi-Agent Development Platform](capstone-projects/multi-agent-development-platform/) | Planner, architect, frontend, backend, QA, reviewer agents; LangGraph orchestration; checkpoints; human approval; logs & evals | LangGraph.js, NestJS |
+| [Forward-Deployed Engagement Simulation](capstone-projects/forward-deployed-engagement/) (C4) | Use-case scoring, platform feature fit, messy-data ingestion, PII redaction + egress guard, permission-aware copilot, acceptance evals with holdout split, handoff runbook | TypeScript, Zod |
 
 ## Running
 

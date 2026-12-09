@@ -1,16 +1,17 @@
 # Completion Report: AI Engineering Mastery Academy
 
-**Date:** 2026-12-06 · **Status:** all five deliverables built and validated offline. Items that could not be verified in
-this environment are listed under [Not verified](#not-verified).
+**Date:** 2026-12-06, updated 2026-12-09 (FDE track) · **Status:** all five deliverables, plus the optional Forward
+Deployed Engineer track, built and validated offline. Items that could not be verified in this environment are listed
+under [Not verified](#not-verified).
 
-## Verification summary (run from the repo root, 2026-12-06)
+## Verification summary (run from the repo root, 2026-12-09)
 
 | Check | Command | Result |
 |---|---|---|
-| Unit/integration tests | `npm test` | 19 workspaces: **272 passed**, 4 skipped (pgvector, need `DATABASE_URL`) |
+| Unit/integration tests | `npm test` | 20 workspaces: **306 passed**, 4 skipped (pgvector, need `DATABASE_URL`) |
 | Strict TypeScript | `npm run typecheck` | exit 0, no errors |
-| PDF books | `npm run validate:pdf` | **12/12 OK** (≥ 25 pages, TOC, page numbers, every chapter present) |
-| Links | `node tools/scripts/check-links.mjs` | 105 unique URLs in 85 files, **0 broken** |
+| PDF books | `npm run validate:pdf` | **13/13 OK** (≥ 25 pages, TOC, page numbers, every chapter present) |
+| Links | `node tools/scripts/check-links.mjs` | 109 unique URLs in 90 files, **0 broken** |
 | Claude Code kit | `node claude-toolkit/verify-kit.mjs` | **7/7** checks pass |
 | Project 04 Claude config | `node scripts/validate-claude-config.mjs` (in `04-claude-code`) | OK |
 | Secrets | regex scan for Anthropic/AWS/GitHub keys and private keys | clean (only a dummy key in a hook test); `.env` gitignored |
@@ -33,6 +34,7 @@ No paid API was used. Every project defaults to a mock or local provider (`LLM_P
 | 10 | Claude Extensibility | 27 | 15 |
 | 11 | Production AI | 25 | 16 |
 | 12 | AI Architecture | 27 | 16 |
+| 13 | Forward Deployed AI Engineering (FDE track) | 36 | 19 |
 
 The books are built from Markdown in `docs/books/` with `npm run build:pdf`. Each has a TOC with real page numbers,
 PDF bookmarks, rendered Mermaid diagrams, highlighted code, interview Q&A, exercises with solutions, and references.
@@ -77,6 +79,17 @@ sheets in `docs/cheat-sheets/`. Session tracking lives in `EXECUTION-LOG.md` and
 | C1 Engineering Knowledge Assistant | Markdown + PDF ingestion, hybrid RRF + rerank, cited answers with page numbers, grounding report, SSE chat UI, NestJS API | 15 tests, eval 7/7, UI checked in a browser |
 | C2 AI Software Engineering Assistant | TypeScript AST analysis, 9 bug rules, diff review with CI exit code, test and doc generation, MCP server (6 tools), Claude review via structured output | 16 tests, all planted bugs found, MCP stdio initialize smoke-tested |
 | C3 Multi-Agent Development Platform | LangGraph with 6 agents, parallel frontend/backend, owner-routed bounded fix loop, 2 human `interrupt()` gates, file checkpoints, JSONL logs, evaluation | 10 tests, eval 3/3 released at 100% coverage, generated workspace typechecks under strict TS |
+| C4 Forward-Deployed Engagement Simulation (FDE track) | Use-case scoring, platform feature fit, messy-data ingestion, PII redaction + egress guard, permission-aware copilot, acceptance evals against agreed criteria with a holdout split, handoff runbook | 34 tests; offline criteria met; dev 22/22, holdout 5/6 (one documented paraphrase miss) |
+
+## FDE track (added 2026-12-09)
+
+[FDE-TRACK.md](FDE-TRACK.md) is a path through existing modules plus the new material:
+
+- Book 13.
+- Capstone C4.
+- 10 engagement templates in `docs/fde-templates/`.
+- An FDE cheat sheet.
+- Cloud-platform facts (Claude Platform on AWS, Bedrock, Google Cloud, Vertex AI, Foundry), verified 2026-12-09 and recorded in `docs/references/claude-verified-facts.md`.
 
 ## Engineering standards applied
 
@@ -91,6 +104,7 @@ sheets in `docs/cheat-sheets/`. Session tracking lives in `EXECUTION-LOG.md` and
 | Item | Why | How to verify |
 |---|---|---|
 | Live Claude API calls (`LLM_PROVIDER=anthropic`) | No API key used, by design | Set `ANTHROPIC_API_KEY`, then run any project's `demo` (this costs money) |
+| C4 on Claude Platform on AWS / Bedrock clients | Packages not installed; no AWS account used | Implement `LlmClient` with `@anthropic-ai/aws-sdk` or `@anthropic-ai/bedrock-sdk` (C4 README) and run `npm run eval` |
 | pgvector integration tests (project 07) | Docker unavailable | `docker compose up -d` in `07-vector-databases`, then `DATABASE_URL=… npm test` |
 | Project 16 Docker image | Docker unavailable | `docker compose up --build` in `16-production-ai-engineering` |
 | Optional Python scripts | Python not installed | Run them with Python 3.11+ |

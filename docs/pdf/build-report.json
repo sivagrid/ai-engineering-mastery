@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-06T16:10:44.145Z",
+  "builtAt": "2026-12-09T17:59:58.880Z",
   "results": [
     {
       "folder": "01-ai-fundamentals",
@@ -83,6 +83,13 @@
       "output": "12-AI-Architecture.pdf",
       "pages": 27,
       "words": 4303,
+      "missing": 0
+    },
+    {
+      "folder": "13-forward-deployed-engineering",
+      "output": "13-Forward-Deployed-AI-Engineering.pdf",
+      "pages": 36,
+      "words": 8630,
       "missing": 0
     }
   ]

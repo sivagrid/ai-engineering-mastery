@@ -1,0 +1,15 @@
+{
+  "customer": "Harborline Freight (fictional)",
+  "sponsor": "VP of Support",
+  "problem": "Support agents spend an average of 6.5 minutes per policy question searching the wiki and past tickets; answers are inconsistent across regions.",
+  "users": "140 support agents in EMEA and APAC, working in the ticketing tool",
+  "baseline": { "policyQuestionsPerWeek": 1200, "avgHandleTimeMinutes": 6.5 },
+  "constraints": {
+    "platform": "claude-platform-aws",
+    "alternativePlatforms": ["bedrock"],
+    "piiPolicy": "No customer email addresses, phone numbers or account numbers may leave the VPC unredacted.",
+    "permissions": "Escalation procedures are visible only to the region's support group.",
+    "pilotDeadlineWeeks": 8
+  },
+  "requiredFeatures": ["messages", "streaming", "prompt_caching", "citations", "token_counting"]
+}

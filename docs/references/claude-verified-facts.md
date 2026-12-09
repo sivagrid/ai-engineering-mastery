@@ -195,3 +195,39 @@ Claude Desktop reads local MCP servers from `claude_desktop_config.json`:
 - macOS: `~/Library/Application Support/Claude/claude_desktop_config.json`
 
 Shape: `{ "mcpServers": { "<name>": { "command": "...", "args": [...], "env": {...} } } }`. Restart the app after editing. (Source: https://modelcontextprotocol.io/quickstart/user — re-verify; Desktop also supports one-click `.mcpb` extensions.)
+
+## Cloud platforms and data residency (added 2026-12-09)
+
+> Verified 2026-12-09 against Anthropic's platform-availability reference and these pages:
+> [Claude in Amazon Bedrock](https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock),
+> [Claude Platform on AWS](https://platform.claude.com/docs/en/build-with-claude/claude-platform-on-aws),
+> [Claude Models on Google Cloud (Anthropic managed)](https://platform.claude.com/docs/en/build-with-claude/claude-models-on-google-cloud/anthropic-managed).
+> Feature availability changes often: re-check before promising a feature to a customer.
+
+| Platform | Operated by | TypeScript client | Model IDs |
+|---|---|---|---|
+| Claude API (first party) | Anthropic | `@anthropic-ai/sdk` → `new Anthropic()` | `claude-opus-5-5` |
+| Claude Platform on AWS | Anthropic (same-day API parity), AWS IAM + billing | `@anthropic-ai/aws-sdk` → `new AnthropicAws()`; needs `AWS_REGION` + `ANTHROPIC_AWS_WORKSPACE_ID` | bare: `claude-opus-5-5` |
+| Claude in Amazon Bedrock | AWS (feature subset) | `@anthropic-ai/bedrock-sdk` (Mantle client) | `anthropic.` prefix: `anthropic.claude-opus-5-5` |
+| Claude Models on Google Cloud (Anthropic managed) | Anthropic, Google IAM + billing | `@anthropic-ai/google-cloud-sdk` → `new AnthropicGoogleCloud()` (beta) | bare |
+| Google Vertex AI ("Google managed") | Google (feature subset) | `AnthropicVertex` client | per Vertex docs |
+| Microsoft Foundry | Microsoft / Anthropic-hosted deployments | per Foundry docs | per deployment |
+
+Feature availability (Yes / No; beta shown as beta):
+
+| Feature | 1P | Platform on AWS | Bedrock | Vertex | Foundry |
+|---|---|---|---|---|---|
+| Messages, streaming, tool use, PDF input, structured outputs, prompt caching, token counting, citations | Yes | Yes | Yes | Yes | Yes |
+| `inference_geo` data residency | Yes | Yes | No | No | No |
+| Message Batches | Yes | Yes | No | No | No |
+| Files API | Yes | Yes | No | No | Yes (Anthropic-hosted deployments) |
+| Web search (server tool) | Yes | Yes | No | Yes (basic version) | Yes |
+| Web fetch / code execution (server tools) | Yes | Yes | No | No | Yes |
+| Agent Skills (Messages API) | Yes | Yes | No | No | Yes |
+| MCP connector | beta | beta | No | No | beta |
+| Managed Agents | beta | beta | No | No | No |
+| Models API | Yes | Yes | No | No | No |
+
+Notes: on Claude Models on Google Cloud (Anthropic managed), `inference_geo` defaults to `"global"`; `"us"` gives US-only inference
+at 1.1x price. Server-side `fallbacks` are unavailable on Bedrock, Vertex and Foundry (use the SDK's client-side
+refusal-fallback middleware there).

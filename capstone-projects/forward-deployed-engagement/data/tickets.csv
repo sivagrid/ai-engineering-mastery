@@ -1,0 +1,11 @@
+ticket_id,created,customer_email,region,subject,body,resolution
+T-1001,2026-03-04,ana.silva@example.com,emea,Damaged pallet,"Pallet arrived crushed, customer Ana Silva (ana.silva@example.com, +44 20 7946 0958) wants to claim. Account ACCT-448812.","Explained 21 day claim deadline and required evidence: bill of lading, photos, invoice."
+T-1002,04/03/2026,li.wei@example.org,apac,Customs hold,"Shipment held by customs for 4 days, shipper Li Wei asks what we can do. Phone +65 6123 4567.","Escalated to regional operations desk per APAC procedure."
+T-1003,2026-03-05,,emea,Storage fee question,"Why was I charged a storage fee? My shipment sat at the depot for a week.","Storage is free for 5 business days, then 15 USD per pallet per day."
+
+T-1001,2026-03-04,ana.silva@example.com,emea,Damaged pallet,"Pallet arrived crushed, customer Ana Silva (ana.silva@example.com, +44 20 7946 0958) wants to claim. Account ACCT-448812.","Explained 21 day claim deadline and required evidence: bill of lading, photos, invoice."
+T-1004,March 6 2026,j.okafor@example.net,emea,Late express,"Express shipment arrived a day late.
+Customer asks for compensation, reach him at j.okafor@example.net","Issued service credit of 50 percent of the shipping charge (guaranteed express)."
+T-1005,2026-03-07,m.tanaka@example.jp,apac,Battery shipment,"Can we ship lithium batteries to Osaka? Contact 090-1234-5678","Yes with UN38.3 documentation, class 9 label, and declaration 48 hours before pickup."
+T-1006,,,,,,
+T-1007,2026-03-09,p.dubois@example.fr,emea,Refund to other account,"Customer wants refund sent to a different bank account ACCT-993301","Refused: refunds only go back to the original payment method."

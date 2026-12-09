@@ -1,0 +1,8 @@
+[
+  { "id": "SC1", "metric": "correctness", "type": "offline", "op": ">=", "threshold": 0.85, "measuredBy": "Golden set answerable questions: answer contains every expected keyword", "owner": "Support lead (SME)" },
+  { "id": "SC2", "metric": "citation_accuracy", "type": "offline", "op": ">=", "threshold": 0.9, "measuredBy": "Golden set answerable questions: answer cites the expected policy", "owner": "FDE" },
+  { "id": "SC3", "metric": "abstention", "type": "offline", "op": ">=", "threshold": 0.8, "measuredBy": "Unanswerable and permission-restricted questions: copilot abstains", "owner": "FDE" },
+  { "id": "SC4", "metric": "pii_violations", "type": "offline", "op": "<=", "threshold": 0, "measuredBy": "Egress guard scan of every outbound prompt", "owner": "Security" },
+  { "id": "SC5", "metric": "latency_p95_ms", "type": "operational", "op": "<", "threshold": 4000, "measuredBy": "End-to-end answer time (offline run here; pilot telemetry later)", "owner": "Platform team" },
+  { "id": "SC6", "metric": "handle_time_change_pct", "type": "business", "op": "<=", "threshold": -20, "measuredBy": "Ticketing system: 4-week pilot vs. 4-week baseline", "owner": "VP of Support" }
+]

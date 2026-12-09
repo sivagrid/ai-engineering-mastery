@@ -1,0 +1,4 @@
+{
+  "emea-agent": { "name": "EMEA support agent", "groups": ["support-all", "support-emea"] },
+  "apac-agent": { "name": "APAC support agent", "groups": ["support-all", "support-apac"] }
+}

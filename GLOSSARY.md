@@ -23,19 +23,23 @@ Concise definitions with the book where the concept is covered in depth.
 | Context window | Maximum tokens (input + output) a model can attend to in one request. | 02 |
 | Cosine similarity | Dot product of two vectors divided by the product of their norms; angle-based similarity. | 06 |
 | Cross-encoder | Model that scores a (query, document) pair jointly; accurate, used for reranking. | 05, 06 |
+| Data residency | Control over where data is stored and processed. On the Claude API and Claude Platform on AWS, `inference_geo` restricts where inference runs; partner platforms rely on region choice. | 13 |
 | Decoder-only transformer | Architecture of GPT/Claude-style LLMs: causal self-attention predicting the next token. | 02 |
 | Effort | Claude API parameter (`output_config.effort`) trading depth of reasoning against tokens/latency. | 03 |
+| Egress guard | A check at the network boundary that refuses to send a request if it still contains sensitive data (e.g. PII patterns) after redaction. | 13 |
 | Embedding | Dense vector representation of text (or images) where semantic similarity ≈ geometric closeness. | 06 |
 | Epoch | One full pass over the training data. | 01 |
 | Evaluation (eval) | Repeatable test set + scoring method measuring LLM system quality. | 02, 11 |
 | Few-shot prompting | Including worked examples in the prompt to steer format and behaviour. | 02 |
 | Fine-tuning | Further training of a pre-trained model on task-specific data. | 02 |
+| Forward Deployed Engineer (FDE) | An engineer who builds and ships systems inside a customer's environment and owns the outcome: discovery, scoping, build, evals, pilot and handoff. | 13 |
 | Function calling | See *Tool use*. | 03 |
 | Gradient descent | Iteratively moving parameters against the gradient of the loss. | 01 |
 | Grounding | Constraining answers to provided sources; detecting unsupported claims. | 05 |
 | Guardrails | Input/output checks: PII redaction, prompt-injection detection, schema validation, policy filters. | 11 |
 | Hallucination | Fluent but unsupported or false model output. | 02, 05 |
 | HNSW | Hierarchical Navigable Small World graph — the most common ANN index. | 06 |
+| Holdout split | Golden-set questions never used while tuning prompts or retrieval; a gap between dev and holdout scores signals overfitting. | 13 |
 | Hook (Claude Code) | User-defined command/HTTP/prompt handler that runs at lifecycle events such as `PreToolUse`. | 10 |
 | Human-in-the-loop (HITL) | Pausing automation for a human approval or edit. | 07, 12 |
 | Hybrid search | Combining lexical (BM25) and vector results, e.g. with Reciprocal Rank Fusion. | 06 |
@@ -60,6 +64,7 @@ Concise definitions with the book where the concept is covered in depth.
 | nDCG | Normalised Discounted Cumulative Gain: graded ranking quality metric. | 06 |
 | Overfitting | Model memorises training data and generalises poorly. | 01 |
 | pgvector | PostgreSQL extension providing a vector type and ANN indexes (HNSW, IVFFlat). | 06 |
+| Pilot | A time-boxed deployment to a small group of real users in their real workflow, with go/no-go criteria agreed beforehand. | 13 |
 | Plugin (Claude Code) | Package of skills, commands, agents, hooks and MCP servers with a `plugin.json` manifest. | 10 |
 | Positional encoding | Information about token order injected into transformer inputs (sinusoidal, RoPE). | 02 |
 | Precision / Recall | Precision = TP/(TP+FP); recall = TP/(TP+FN). | 01 |
@@ -79,6 +84,7 @@ Concise definitions with the book where the concept is covered in depth.
 | Streaming | Receiving tokens incrementally via server-sent events. | 03 |
 | Structured outputs | Constraining model output to a JSON Schema. | 03 |
 | Subagent | Specialised assistant with its own context window, prompt and tool set that the main agent delegates to. | 10 |
+| Success criteria | Metric, threshold, measurement method and owner agreed with the customer before building; the contract an engagement is judged by. | 13 |
 | Supervised learning | Learning from labelled input/output pairs. | 01 |
 | System prompt | Highest-priority instructions that frame model behaviour. | 02 |
 | Temperature | Sampling randomness; not accepted by the newest Claude models (use effort/prompting). | 02, 03 |
@@ -87,6 +93,7 @@ Concise definitions with the book where the concept is covered in depth.
 | Tool use | Model emits a structured request to call a developer-defined function; the app executes it and returns the result. | 03, 09 |
 | Transformer | Neural architecture built from attention + feed-forward blocks with residual connections. | 02 |
 | Unsupervised learning | Finding structure in unlabelled data (clustering, dimensionality reduction). | 01 |
+| Use-case scoring | Ranking candidate AI use cases on value, feasibility, verifiability, error tolerance and time to value, with vetoes for infeasible or unverifiable ones. | 13 |
 | Vector database | Database optimised for storing embeddings and similarity search with metadata filters. | 06 |
 | Worktree | Git feature for multiple working directories on separate branches; used for parallel Claude Code sessions. | 04 |
 | Zero-shot prompting | Asking the model to perform a task with instructions only, no examples. | 02 |

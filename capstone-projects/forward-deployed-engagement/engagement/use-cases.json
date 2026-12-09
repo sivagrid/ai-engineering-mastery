@@ -1,0 +1,6 @@
+[
+  { "id": "copilot", "name": "Agent copilot: answer policy questions with citations", "scores": { "value": 4, "feasibility": 5, "verifiability": 5, "errorTolerance": 4, "timeToValue": 5 }, "notes": "Wiki + resolved tickets exist; SMEs can verify against policy text; agent stays in the loop." },
+  { "id": "routing", "name": "Auto-classify and route inbound tickets", "scores": { "value": 4, "feasibility": 4, "verifiability": 5, "errorTolerance": 4, "timeToValue": 4 }, "notes": "Historical queue assignments give labels." },
+  { "id": "auto-reply", "name": "Fully automated email replies to customers", "scores": { "value": 5, "feasibility": 3, "verifiability": 3, "errorTolerance": 1, "timeToValue": 3 }, "notes": "No human review; wrong answers reach customers directly." },
+  { "id": "delay-prediction", "name": "Predict shipment delays from free-text notes", "scores": { "value": 3, "feasibility": 1, "verifiability": 2, "errorTolerance": 3, "timeToValue": 2 }, "notes": "No labelled outcome data linking notes to delays." }
+]

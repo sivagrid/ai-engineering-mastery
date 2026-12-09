@@ -284,6 +284,33 @@ Projects: [`15-ai-multi-agent-systems`](15-ai-multi-agent-systems/), [`capstone-
 
 Each book ends with *Interview Questions and Answers*, *Exercises and Solutions* and *References*.
 
+## Book 13 — Forward Deployed AI Engineering
+
+PDF: [docs/pdf/13-Forward-Deployed-AI-Engineering.pdf](docs/pdf/13-Forward-Deployed-AI-Engineering.pdf) · Source: [docs/books/13-forward-deployed-engineering](docs/books/13-forward-deployed-engineering/) · Roadmap: M17 (FDE track)
+
+Projects: [`capstone-projects/forward-deployed-engagement`](capstone-projects/forward-deployed-engagement/)
+
+| # | Chapter |
+|---|---|
+| 1 | The Forward Deployed Engineer |
+| 2 | The Engagement Lifecycle |
+| 3 | Discovery |
+| 4 | Use-Case Selection and Scoping |
+| 5 | Success Criteria and Evals as the Contract |
+| 6 | Customer Environments and Platforms |
+| 7 | Data Access, Privacy and Security Reviews |
+| 8 | Prototyping That Survives Contact |
+| 9 | Integrating with Enterprise Systems |
+| 10 | Working in Unfamiliar Codebases |
+| 11 | Demos That Build Trust |
+| 12 | From Pilot to Production |
+| 13 | Handoff and Enablement |
+| 14 | Communication and Stakeholder Management |
+| 15 | Case Study: The Harborline Support Copilot |
+| 16 | Anti-Patterns |
+
+Each book ends with *Interview Questions and Answers*, *Exercises and Solutions* and *References*.
+
 ## Claude Engineering Toolkit
 
 See [claude-toolkit/README.md](claude-toolkit/README.md): CLI reference, model selection, Desktop configuration, CLAUDE.md templates,
@@ -309,3 +336,8 @@ prompt templates, context engineering, skills, subagents, hooks, MCP configs, re
 | Skills, plugins, subagents | 10 | 13-claude-skills, 14-claude-subagents |
 | Multi-agent patterns | 12 | 15-ai-multi-agent-systems, capstone C3 |
 | LLM gateway, reliability, cost | 11 | 16-production-ai-engineering |
+| FDE: discovery, scoping, success criteria, pilots, handoff | 13 | capstone C4, docs/fde-templates |
+| Claude platforms (Claude Platform on AWS, Bedrock, Google Cloud, Foundry) | 13 | capstone C4 (npm run fit) |
+| PII redaction, egress guard, permission-aware retrieval | 13, 11 | capstone C4, 16-production-ai-engineering |
+
+Forward Deployed Engineer path: see [FDE-TRACK.md](FDE-TRACK.md).

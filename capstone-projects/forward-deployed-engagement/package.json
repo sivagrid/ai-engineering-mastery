@@ -1,0 +1,27 @@
+{
+  "name": "forward-deployed-engagement",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Capstone 4: forward-deployed engagement simulation: use-case scoring, platform feature fit, messy-data ingestion with PII redaction, permission-aware copilot with egress guard, acceptance evals against agreed success criteria, pilot and handoff reports",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "scope": "tsx src/cli.ts scope",
+    "fit": "tsx src/cli.ts fit",
+    "ingest": "tsx src/cli.ts ingest",
+    "ask": "tsx src/cli.ts ask",
+    "eval": "tsx src/cli.ts eval",
+    "report": "tsx src/cli.ts report"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
